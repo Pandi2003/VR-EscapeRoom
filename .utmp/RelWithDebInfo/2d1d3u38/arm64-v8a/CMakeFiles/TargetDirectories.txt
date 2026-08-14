@@ -1,0 +1,5 @@
+C:/Users/nicop/OneDrive/Escritorio/TFG_VR/.utmp/RelWithDebInfo/2d1d3u38/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/nicop/OneDrive/Escritorio/TFG_VR/.utmp/RelWithDebInfo/2d1d3u38/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/nicop/OneDrive/Escritorio/TFG_VR/.utmp/RelWithDebInfo/2d1d3u38/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/nicop/OneDrive/Escritorio/TFG_VR/.utmp/RelWithDebInfo/2d1d3u38/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/nicop/OneDrive/Escritorio/TFG_VR/.utmp/RelWithDebInfo/2d1d3u38/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
